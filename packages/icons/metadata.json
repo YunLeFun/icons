@@ -725,5 +725,41 @@
       "url": "https://github.com/YunYouJun/life/blob/main/assets/brand/life-app-icon.svg",
       "sync": true
     }
+  },
+  {
+    "name": "augma-mark",
+    "product": "augma",
+    "variant": "mark",
+    "title": "Augma",
+    "titleZh": "Augma",
+    "description": "深蓝字母 A 外围环绕青色细环与两段相对的橙色圆头弧，组成环形 HUD 透明标记，造型取自 Augma 的原生 AugmaRing 组件。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["augma", "ar", "hud", "ring", "增强现实", "环形", "组件库", "vue", "mark", "主体"],
+    "website": "https://augma.yyj.moe/",
+    "source": {
+      "repository": "YunYouJun/augma",
+      "path": "assets/brand/augma-mark.svg",
+      "url": "https://github.com/YunYouJun/augma/blob/main/assets/brand/augma-mark.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "augma-app-icon",
+    "product": "augma",
+    "variant": "app-icon",
+    "title": "Augma",
+    "titleZh": "Augma",
+    "description": "满幅深蓝渐变背景上，白色字母 A 被青色细环与两段橙色弧环绕的方形应用图标。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["augma", "ar", "hud", "ring", "增强现实", "环形", "组件库", "vue", "app-icon", "完整图标"],
+    "website": "https://augma.yyj.moe/",
+    "source": {
+      "repository": "YunYouJun/augma",
+      "path": "assets/brand/augma-app-icon.svg",
+      "url": "https://github.com/YunYouJun/augma/blob/main/assets/brand/augma-app-icon.svg",
+      "sync": true
+    }
   }
 ]

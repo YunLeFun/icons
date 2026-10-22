@@ -81,6 +81,7 @@ describe('@yunlefun/icons', () => {
       advjs: 'https://advjs.org/',
       'advjs-studio': 'https://advjs.yunle.fun/',
       apps: 'https://apps.yunle.fun/',
+      augma: 'https://augma.yyj.moe/',
       brand: 'https://www.yunle.fun/',
       cards: 'https://cards.yunle.fun/',
       cms: 'https://cms.yunle.fun/',

@@ -6,9 +6,12 @@
 
 | 产品 | 版本 | 资源清单 | 消费项目 |
 | --- | --- | --- | --- |
+| Augma | v1 | [manifest.json](augma/v1/manifest.json) | [YunYouJun/augma](https://github.com/YunYouJun/augma) |
 | 暴力电驴 / Dayun Kicker | v2 | [manifest.json](dayun-kicker/v2/manifest.json) | [YunLeFun/dayun-kicker](https://github.com/YunLeFun/dayun-kicker) |
 | 云生 / Yunsheng | v4 | [manifest.json](life/v4/manifest.json) | [YunYouJun/life](https://github.com/YunYouJun/life) |
 | 云匣 / YunBox | v1 | [manifest.json](yunbox/v1/manifest.json) | [YunLeFun/yunbox](https://github.com/YunLeFun/yunbox) |
+
+`augma/v1` 保存应用图标与平面 Logo 的 SVG，以及橙弧、字母、青色细环三图层的 `Augma.icon`，字母为深色外观单独指定浅色填充。对应 SVG 集合中的 `augma-app-icon` / `augma-mark`，详见 [Augma 原稿说明](augma/v1/README.md)。
 
 `dayun-kicker/v2` 保存生成原图、1024 px sRGB 方形主图、提示词和 `DayunKicker.icon`。它是一个完整插画图层，尚未拆分出透明前景 mark；未来 GZA 图标另行设计。
 
