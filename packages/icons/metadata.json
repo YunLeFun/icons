@@ -1,5 +1,53 @@
 [
   {
+    "name": "augma-mark",
+    "product": "augma",
+    "variant": "mark",
+    "title": "Augma",
+    "titleZh": "Augma",
+    "description": "带底部短横的 A 与青橙双色断环组成的透明标志。",
+    "category": "utility",
+    "style": "color",
+    "tags": [
+      "augma",
+      "AR",
+      "HUD",
+      "增强现实",
+      "mark"
+    ],
+    "website": "https://augma.yyj.moe/",
+    "source": {
+      "repository": "YunYouJun/augma",
+      "path": "assets/brand/augma-mark.svg",
+      "url": "https://github.com/YunYouJun/augma/blob/main/assets/brand/augma-mark.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "augma-app-icon",
+    "product": "augma",
+    "variant": "app-icon",
+    "title": "Augma",
+    "titleZh": "Augma",
+    "description": "深蓝渐变底板上的冰白色 A 和青橙双色断环。",
+    "category": "utility",
+    "style": "color",
+    "tags": [
+      "augma",
+      "AR",
+      "HUD",
+      "增强现实",
+      "app-icon"
+    ],
+    "website": "https://augma.yyj.moe/",
+    "source": {
+      "repository": "YunYouJun/augma",
+      "path": "assets/brand/augma-app-icon.svg",
+      "url": "https://github.com/YunYouJun/augma/blob/main/assets/brand/augma-app-icon.svg",
+      "sync": true
+    }
+  },
+  {
     "name": "design-mark",
     "product": "design",
     "variant": "mark",

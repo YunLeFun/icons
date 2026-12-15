@@ -1,0 +1,104 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.06275,0.29020,0.38824,1.00000",
+      "srgb:0.01961,0.05882,0.15294,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.24,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.76,
+        "y": 1
+      }
+    }
+  },
+  "fill-specializations": [
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.03137,0.15294,0.23922,1.00000",
+          "srgb:0.00784,0.03529,0.10588,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.16,
+            "y": 0
+          },
+          "stop": {
+            "x": 0.8,
+            "y": 1
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "letter.svg",
+          "name": "Augma",
+          "fill-specializations": [
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.55
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.22
+      }
+    },
+    {
+      "layers": [
+        {
+          "image-name": "arcs.svg",
+          "name": "Tracking arcs",
+          "fill-specializations": [
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.78431,0.78431,0.78431,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "ring.svg",
+          "name": "HUD",
+          "fill-specializations": [
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.58824,0.58824,0.58824,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.28
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.16
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

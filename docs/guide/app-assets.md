@@ -58,6 +58,12 @@ pnpm icons:export
 
 消费仓库为 `YunLeFun/yunbox`，清单中的文件全部对应 `assets/brand/`，两边保留相同的 `manifest.json`。应用打包时用 `actool` 编译 `.icon`，并保留由 SVG 渲染的 ICNS 作为旧系统兜底。
 
+## Augma v2
+
+透明标志使用 `ylf:augma-mark`，带深蓝渐变底板的应用图标使用 `ylf:augma-app-icon`。iOS 和 macOS 共用 `assets/apps/augma/v2/Augma.icon`，可在 Icon Composer 中分别编辑冰白色 A 和青橙断环。
+
+在 `YunYouJun/augma` 运行 `pnpm icons:check --source /path/to/YunLeFun/icons`，校验 `assets/brand` 与归档清单及各图层的 SHA-256 是否一致。
+
 ## 添加产品
 
 在 `assets/apps` 建立产品 / 版本目录，记录文件 SHA-256、生成或设计来源、消费者及导出方式。提供可编辑的 SVG 前景后，再按照[贡献图标](contributing.md)接入 SVG 集合，保持显式的 `-mark` / `-app-icon` 变体。

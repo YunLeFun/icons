@@ -131,6 +131,7 @@ const iconsConfig: IconsConfig = {
       'YunLeFun/www.yunle.fun': 'www.yunle.fun',
       'YunLeFun/yunbox': 'yunbox',
       'YunYouJun/advjs': '../YunYouJun/advjs',
+      'YunYouJun/augma': '../YunYouJun/augma',
       'YunYouJun/cook': '../YunYouJun/cook',
       'YunYouJun/el-bot': '../YunYouJun/el-bot',
       'YunYouJun/go-far-away': '../YunYouJun/go-far-away',
