@@ -773,5 +773,79 @@
       "url": "https://github.com/YunYouJun/life/blob/main/assets/brand/life-app-icon.svg",
       "sync": true
     }
+  },
+  {
+    "name": "craft-hub-mark",
+    "product": "craft-hub",
+    "variant": "mark",
+    "title": "Craft Hub",
+    "titleZh": "Craft Hub 本地开发工作台",
+    "description": "品牌蓝顶面、青色左面与日光黄右面组成的正面立方体透明主体标记。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["craft-hub", "工作台", "workbench", "developer", "开发者", "workspace", "cube", "desktop", "mark", "主体"],
+    "website": "https://craft-hub.yunyoujun.cn/",
+    "source": {
+      "repository": "YunYouJun/craft-hub",
+      "path": "apps/desktop/assets/icon.icon",
+      "url": "https://github.com/YunYouJun/craft-hub/blob/main/apps/desktop/assets/icon.icon",
+      "sync": false,
+      "derivation": "由 Icon Composer Liquid Glass 原稿的 top、left、right 三个 1024pt 图层按 1/16 等比映射到 64 网格的平面派生 SVG；透明画布上原稿白色顶面改用品牌蓝 #2563eb 以保证浅色背景可辨识；玻璃、半透明与系统阴影交给平台渲染。"
+    }
+  },
+  {
+    "name": "craft-hub-app-icon",
+    "product": "craft-hub",
+    "variant": "app-icon",
+    "title": "Craft Hub",
+    "titleZh": "Craft Hub 本地开发工作台",
+    "description": "满幅晴空蓝渐变背景与三色立方体组成的方形应用图标，平面化自 macOS Liquid Glass 原稿。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["craft-hub", "工作台", "workbench", "developer", "开发者", "workspace", "cube", "desktop", "app icon", "完整图标"],
+    "website": "https://craft-hub.yunyoujun.cn/",
+    "source": {
+      "repository": "YunYouJun/craft-hub",
+      "path": "apps/desktop/assets/icon.icon",
+      "url": "https://github.com/YunYouJun/craft-hub/blob/main/apps/desktop/assets/icon.icon",
+      "sync": false,
+      "derivation": "由 Icon Composer Liquid Glass 原稿的 top、left、right 三个 1024pt 图层按 1/16 等比映射到 64 网格的平面派生 SVG；玻璃、半透明与系统阴影交给平台渲染。"
+    }
+  },
+  {
+    "name": "web-resume-mark",
+    "product": "web-resume",
+    "variant": "mark",
+    "title": "Web Resume",
+    "titleZh": "在线简历",
+    "description": "头像与信息栏组成的蓝色透明简历卡片主体标记。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["web resume", "在线简历", "简历", "resume", "cv", "profile", "mark", "主体"],
+    "website": "https://web-resume.yunyoujun.cn/",
+    "source": {
+      "repository": "YunYouJun/web-resume",
+      "path": "public/img/icons/web-resume-mark.svg",
+      "url": "https://github.com/YunYouJun/web-resume/blob/main/public/img/icons/web-resume-mark.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "web-resume-app-icon",
+    "product": "web-resume",
+    "variant": "app-icon",
+    "title": "Web Resume",
+    "titleZh": "在线简历",
+    "description": "满幅蓝青渐变背景与白色简历卡片组成的方形应用图标。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["web resume", "在线简历", "简历", "resume", "cv", "profile", "app icon", "完整图标"],
+    "website": "https://web-resume.yunyoujun.cn/",
+    "source": {
+      "repository": "YunYouJun/web-resume",
+      "path": "public/img/icons/web-resume-app-icon.svg",
+      "url": "https://github.com/YunYouJun/web-resume/blob/main/public/img/icons/web-resume-app-icon.svg",
+      "sync": true
+    }
   }
 ]

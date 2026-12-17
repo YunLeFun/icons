@@ -133,10 +133,12 @@ const iconsConfig: IconsConfig = {
       'YunYouJun/advjs': '../YunYouJun/advjs',
       'YunYouJun/augma': '../YunYouJun/augma',
       'YunYouJun/cook': '../YunYouJun/cook',
+      'YunYouJun/craft-hub': '../YunYouJun/craft-hub',
       'YunYouJun/el-bot': '../YunYouJun/el-bot',
       'YunYouJun/go-far-away': '../YunYouJun/go-far-away',
       'YunYouJun/life': '../YunYouJun/life',
       'YunYouJun/smap': '../YunYouJun/smap',
+      'YunYouJun/web-resume': '../YunYouJun/web-resume',
     },
   },
 }

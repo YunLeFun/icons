@@ -86,6 +86,7 @@ describe('@yunlefun/icons', () => {
       cards: 'https://cards.yunle.fun/',
       cms: 'https://cms.yunle.fun/',
       cook: 'https://cook.yunle.fun/',
+      'craft-hub': 'https://craft-hub.yunyoujun.cn/',
       design: 'https://ui.yunle.fun/',
       drive: 'https://drive.yunle.fun/',
       'el-bot': 'https://docs.bot.elpsy.cn/',
@@ -97,6 +98,7 @@ describe('@yunlefun/icons', () => {
       skykeeper: undefined,
       smap: 'https://smap.yunle.fun/',
       support: 'https://support.yunle.fun/',
+      'web-resume': 'https://web-resume.yunyoujun.cn/',
       wenta: 'https://wenta.yunle.fun/',
       yunbox: undefined,
     }
