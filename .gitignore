@@ -6,3 +6,5 @@ docs/.vitepress/cache
 docs/.vitepress/dist
 .artifacts/
 packages/icons/icons/
+.build/
+.swiftpm/

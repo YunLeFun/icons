@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "pixelSize": 256,
+  "icons": [
+    {
+      "name": "advjs-app-icon",
+      "product": "advjs",
+      "sourceSvgSha256": "dd2c30dd66a594e0eabd322a1733151822b359bd0ad51b4bcbe5080c345d00b0",
+      "pngSha256": "41764cfa6a902ad54d0ef3a31403e78395fdde051ca19a8b6cdfb02d289e2f18",
+      "bytes": 28491
+    },
+    {
+      "name": "advjs-studio-app-icon",
+      "product": "advjs-studio",
+      "sourceSvgSha256": "b6ba52704a9168a00f79c6a1903e99664cb61578eadc99ba6691d40491a49546",
+      "pngSha256": "9bfc5d520890e7af05d28cf125d31c40b7a29a292927739df5548c10a83c33fd",
+      "bytes": 32901
+    },
+    {
+      "name": "apps-app-icon",
+      "product": "apps",
+      "sourceSvgSha256": "991024b74435f8be461d4dd70016b394de8d85e924985620a41353b1ade4a5f4",
+      "pngSha256": "950ec2fe99c9e66adbe5d854b63233f6b59aa5a4964b795a12178ce73fc4f9b1",
+      "bytes": 1931
+    },
+    {
+      "name": "augma-app-icon",
+      "product": "augma",
+      "sourceSvgSha256": "6a16865efcb5901005ccbd5d77ff281d0c734e1dfba0800e9e3f27be5ab46332",
+      "pngSha256": "177c9c2324d7c6bc524d1d44da473601ad278abc544613dca6c36f849756c14b",
+      "bytes": 13145
+    },
+    {
+      "name": "brand-app-icon",
+      "product": "brand",
+      "sourceSvgSha256": "b9983de18b6998a15f216041423eb6bf5da0023bc1f27e1517c4a5e1e0442c99",
+      "pngSha256": "5e60ef1678327550770ac9ccc0d418d9d74a0d632b59cb98f4d9448decee0718",
+      "bytes": 2277
+    },
+    {
+      "name": "cards-app-icon",
+      "product": "cards",
+      "sourceSvgSha256": "a431aee504bd2b7d1e6f6d7c1dffe2a419658233c5b85663360275f543946a58",
+      "pngSha256": "3142b7ca6d14ce9fbe0e4b3ec842a41449886ea99662978ed7e7866c3f041c79",
+      "bytes": 5462
+    },
+    {
+      "name": "cms-app-icon",
+      "product": "cms",
+      "sourceSvgSha256": "b305921ce4eea245d2737ba48feab9c46f8051cd01605414cc5ed3b37ff966e0",
+      "pngSha256": "fe1480c733616141d456dd9b1721bbc61c9697a57ec05d4c368ed293559c05a2",
+      "bytes": 7697
+    },
+    {
+      "name": "cook-app-icon",
+      "product": "cook",
+      "sourceSvgSha256": "d53ec42d6a8d8634cb524e8e5befc5de8ab7a5a2cb37a1e9d24265ff1bf3993e",
+      "pngSha256": "3f7eca5a94b23d2f94aa5db70f66717bbcda47ca1c11432fb3cd9e195ae335f2",
+      "bytes": 16007
+    },
+    {
+      "name": "design-app-icon",
+      "product": "design",
+      "sourceSvgSha256": "6f5ba828e9dd65d14ca0145eb5f72ee9f40469d3d9bd84dc926d8c21ddd451e1",
+      "pngSha256": "446a42eb7185be7e5f3aaf07b59a06a49cbd3fdaa34ab5af6e302a0501239aaa",
+      "bytes": 1445
+    },
+    {
+      "name": "drive-app-icon",
+      "product": "drive",
+      "sourceSvgSha256": "bc2b93956e074087f3361562f9ae1f5474a18beec1f39a320ea0db0b71b40afc",
+      "pngSha256": "bfa0288f0b9beab748bc2845cfa1270ab95cd75b3254fc423745f5c788e70e7b",
+      "bytes": 4387
+    },
+    {
+      "name": "el-bot-app-icon",
+      "product": "el-bot",
+      "sourceSvgSha256": "29b3334bbbf9de4f0474b62bcc628ee16b98ce4e45ce4341b4fc38e555119eef",
+      "pngSha256": "e6afa44f3782c2f49951faee0524db7016398847c85f62704a6aaadcc0c0237f",
+      "bytes": 3295
+    },
+    {
+      "name": "fc-app-icon",
+      "product": "fc",
+      "sourceSvgSha256": "ad56fc19aad17db087d113e70cc7b3069365b6bb4fe0a1cf66ec6f3b4f846cf6",
+      "pngSha256": "70c66afe20b4459d558107e17c5eeaeeb7a39a0dbce915363cfa83ef56f29431",
+      "bytes": 4737
+    },
+    {
+      "name": "go-far-away-app-icon",
+      "product": "go-far-away",
+      "sourceSvgSha256": "d1faf0de8f97b630e73440cf318b68b32f2f4d9e800ebf7b18e2cac06f87c324",
+      "pngSha256": "b69eb13ac4cb7ed5b97b5fe6cee09c3539a02f5b33d8aee18a2ce128bb8d94e3",
+      "bytes": 12708
+    },
+    {
+      "name": "home-app-icon",
+      "product": "home",
+      "sourceSvgSha256": "98dff13be8ecc6197a061f74150499682ba0ae08e4d47a40cf09f91f20593bb6",
+      "pngSha256": "2571ec31d58a87dafdf95c95c088f0ae2eb454dcc0e4445dfd87da119b49ee59",
+      "bytes": 5025
+    },
+    {
+      "name": "life-app-icon",
+      "product": "life",
+      "sourceSvgSha256": "4fc6675b80cec658142fb8f8ba188f77e8db5d0c35f5b1b6dbb286a69d212d7e",
+      "pngSha256": "e7c6ef64b5e3777a3ca24bf1414dfb716e6013f5f67f71891e1286fcaed777e8",
+      "bytes": 6282
+    },
+    {
+      "name": "play-app-icon",
+      "product": "play",
+      "sourceSvgSha256": "9c26cd21edfd646129d5ccc0e210587d3b6ba4a4ecfe158c2502f4e93d8a87a7",
+      "pngSha256": "862fab5d6337f7bdb2b682f232e37e43597256968dd8942ce032d4d2c241eac4",
+      "bytes": 10393
+    },
+    {
+      "name": "skykeeper-app-icon",
+      "product": "skykeeper",
+      "sourceSvgSha256": "a6ebf09846c618b3d4eba4a61a20e8cc2db6c195e15d905360993ec4d3056afe",
+      "pngSha256": "cbe7c7347e2c3ffda41129ef94e3bdc6f2885437384d282c0a6d2496b0ffdafc",
+      "bytes": 12222
+    },
+    {
+      "name": "smap-app-icon",
+      "product": "smap",
+      "sourceSvgSha256": "b66cd5e2f2a65d2ef15fa36fbc649a02fbc1c130ee976d5dbbc23da8b58b2608",
+      "pngSha256": "9aa15954df64f01b369bb65eeab2ae8ecc952e8604f6b90b0c6bf91517ebce25",
+      "bytes": 10677
+    },
+    {
+      "name": "support-app-icon",
+      "product": "support",
+      "sourceSvgSha256": "77b90449ee522c051b80e26d5f4562d79731cff82fe6241851dec1d4379bc3c8",
+      "pngSha256": "49c15db0251b05c02131d648d6a2438c68191fa3a2d9b0bb330a25a626c0ef5c",
+      "bytes": 7450
+    },
+    {
+      "name": "todo-app-icon",
+      "product": "todo",
+      "sourceSvgSha256": "03a192e3baf30378b1764e36f8d0f5881d8cc583eb60a9feefab08185422daa9",
+      "pngSha256": "ff212225bc3ea29fb8b4adc56b4b3f9d47d244bb41257552a1d1b2b440138866",
+      "bytes": 31092
+    },
+    {
+      "name": "wenta-app-icon",
+      "product": "wenta",
+      "sourceSvgSha256": "f2eb628f7a626930ee84c5c533cd0a2c74db72987e14c031a8e98d28301de66e",
+      "pngSha256": "3130c6ccbe4443cc36a5bf2a5636e782e545c56999c28b854c208de359804086",
+      "bytes": 7106
+    },
+    {
+      "name": "yunbox-app-icon",
+      "product": "yunbox",
+      "sourceSvgSha256": "9b721d36da419180ceeb9c1a16a81c1dc49b03019a2e544f139f80977ea81f9c",
+      "pngSha256": "efbb7748ec86f9aa8df7ef4e013d3a7c6dc30d1d325a01efbe14f783d71d147a",
+      "bytes": 3022
+    }
+  ]
+}

@@ -12,10 +12,13 @@ export default antfu({
     'docs/.vitepress/dist/**',
     '.artifacts/**',
     'packages/icons/icons/**',
+    '.build/**',
+    '.swiftpm/**',
+    'packages/apple/**',
   ],
 }, {
   // These files are executable acceptance/build scripts, not library entry points.
-  files: ['tests/consumer/**/*.mjs'],
+  files: ['tests/consumer/**/*.mjs', 'scripts/**/*.mjs'],
   rules: {
     'antfu/no-top-level-await': 'off',
     'no-console': 'off',

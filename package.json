@@ -8,6 +8,9 @@
     "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
   },
   "scripts": {
+    "apple:build": "node scripts/build-apple-icons.mjs",
+    "apple:check": "node scripts/build-apple-icons.mjs --check",
+    "apple:test": "swift test",
     "build": "pnpm --filter @yunlefun/icons build",
     "changelog": "pnpm --dir packages/icons exec conventional-changelog -p angular -i ../../CHANGELOG.md -s -r 0",
     "consumer:browser:install": "pnpm --filter @yunlefun/icons-consumer-tests browser:install",
