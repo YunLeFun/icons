@@ -1302,7 +1302,7 @@
         "source": {
           "kind": "official-source",
           "sha256": "b305921ce4eea245d2737ba48feab9c46f8051cd01605414cc5ed3b37ff966e0",
-          "url": "https://7975-yunlefun-8g7ybcxc7345c490-1325586649.tcb.qcloud.la/catalog-icons/cms-app-icon-v2.svg",
+          "url": "https://raw.githubusercontent.com/YunLeFun/icons/cf3b05edf027e75641cb153f6cb98fca91137567/packages/icons/svg/cms-app-icon.svg",
           "repository": "YunLeFun/icons",
           "path": "packages/icons/svg/cms-app-icon.svg"
         }

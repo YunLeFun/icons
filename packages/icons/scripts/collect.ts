@@ -80,7 +80,8 @@ const collected = await Promise.all(synchronizedMetadata.map(async (icon): Promi
     readFile(sourcePath, 'utf8'),
     readCanonicalIcon(targetPath),
   ])
-  const normalizedSource = normalize(sourceContent, colorStrategy, optimizeOptions)
+  const optimizedSource = createOptimizedSVG(sourceContent, colorStrategy, optimizeOptions)
+  const normalizedSource = normalize(optimizedSource.toMinifiedString(), colorStrategy, optimizeOptions)
   const normalizedTarget = targetContent === undefined
     ? undefined
     : normalize(targetContent, colorStrategy, optimizeOptions)
@@ -88,7 +89,7 @@ const collected = await Promise.all(synchronizedMetadata.map(async (icon): Promi
   return {
     name: icon.name,
     targetPath,
-    content: `${createOptimizedSVG(sourceContent, colorStrategy, optimizeOptions).toPrettyString()}\n`,
+    content: `${optimizedSource.toPrettyString()}\n`,
     changed: normalizedSource !== normalizedTarget,
   }
 }))

@@ -305,8 +305,8 @@
     "website": "https://cook.yunle.fun/",
     "source": {
       "repository": "YunYouJun/cook",
-      "path": "public/brand/cook-mark.svg",
-      "url": "https://github.com/YunYouJun/cook/blob/main/public/brand/cook-mark.svg",
+      "path": "apps/web/public/brand/cook-mark.svg",
+      "url": "https://github.com/YunYouJun/cook/blob/main/apps/web/public/brand/cook-mark.svg",
       "sync": true
     }
   },
@@ -323,8 +323,8 @@
     "website": "https://cook.yunle.fun/",
     "source": {
       "repository": "YunYouJun/cook",
-      "path": "public/brand/cook-app-icon.svg",
-      "url": "https://github.com/YunYouJun/cook/blob/main/public/brand/cook-app-icon.svg",
+      "path": "apps/web/public/brand/cook-app-icon.svg",
+      "url": "https://github.com/YunYouJun/cook/blob/main/apps/web/public/brand/cook-app-icon.svg",
       "sync": true
     }
   },
@@ -759,6 +759,42 @@
       "repository": "YunYouJun/augma",
       "path": "assets/brand/augma-app-icon.svg",
       "url": "https://github.com/YunYouJun/augma/blob/main/assets/brand/augma-app-icon.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "todo-mark",
+    "product": "todo",
+    "variant": "mark",
+    "title": "YunLe Todo",
+    "titleZh": "云乐坊待办",
+    "description": "晴空双蓝液态玻璃折勾组成的透明待办标记。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["todo", "云乐坊待办", "待办", "任务", "清单", "checklist", "glass", "mark", "主体"],
+    "website": "https://todo.yunle.fun/",
+    "source": {
+      "repository": "YunLeFun/todo",
+      "path": "apps/web/public/todo-mark.svg",
+      "url": "https://github.com/YunLeFun/todo/blob/main/apps/web/public/todo-mark.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "todo-app-icon",
+    "product": "todo",
+    "variant": "app-icon",
+    "title": "YunLe Todo",
+    "titleZh": "云乐坊待办",
+    "description": "满幅晴空电光蓝渐变背景与半透明磨砂玻璃折勾组成的方形应用图标。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["todo", "云乐坊待办", "待办", "任务", "清单", "checklist", "glass", "app-icon", "完整图标"],
+    "website": "https://todo.yunle.fun/",
+    "source": {
+      "repository": "YunLeFun/todo",
+      "path": "apps/web/public/todo-app-icon.svg",
+      "url": "https://github.com/YunLeFun/todo/blob/main/apps/web/public/todo-app-icon.svg",
       "sync": true
     }
   }

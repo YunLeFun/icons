@@ -127,6 +127,7 @@ const iconsConfig: IconsConfig = {
       'YunLeFun/play': 'play',
       'YunLeFun/skykeeper': 'skykeeper',
       'YunLeFun/support': 'support',
+      'YunLeFun/todo': 'todo',
       'YunLeFun/wenta': 'wenta',
       'YunLeFun/www.yunle.fun': 'www.yunle.fun',
       'YunLeFun/yunbox': 'yunbox',

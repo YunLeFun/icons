@@ -97,6 +97,7 @@ describe('@yunlefun/icons', () => {
       skykeeper: undefined,
       smap: 'https://smap.yunle.fun/',
       support: 'https://support.yunle.fun/',
+      todo: 'https://todo.yunle.fun/',
       wenta: 'https://wenta.yunle.fun/',
       yunbox: undefined,
     }
