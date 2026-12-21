@@ -58,18 +58,11 @@ pnpm icons:export
 
 消费仓库为 `YunLeFun/yunbox`，清单中的文件全部对应 `assets/brand/`，两边保留相同的 `manifest.json`。应用打包时用 `actool` 编译 `.icon`，并保留由 SVG 渲染的 ICNS 作为旧系统兜底。
 
-## Augma v1
+## Augma v2
 
-Augma 是 AR / HUD 风格的 Vue 组件库，附带 macOS 演示 App。图标为深蓝渐变底板上的白色字母 A，外围是与原生 `AugmaRing` 同款的环形 HUD，即青色细环与两段相对的圆头橙色弧：
+透明标志使用 `ylf:augma-mark`，带深蓝渐变底板的应用图标使用 `ylf:augma-app-icon`。iOS 和 macOS 共用 `assets/apps/augma/v2/Augma.icon`，可在 Icon Composer 中分别编辑冰白色 A 和青橙断环。
 
-| 用途 | Iconify | UnoCSS |
-| --- | --- | --- |
-| 应用图标 | `ylf:augma-app-icon` | `i-ylf-augma-app-icon` |
-| 平面独立 Logo | `ylf:augma-mark` | `i-ylf-augma-mark` |
-
-中心原稿位于 `assets/apps/augma/v1`，包含两份 SVG、分层 `Augma.icon` 项目和 SHA-256 清单。`.icon` 只用矢量图层：背景是线性渐变填充，从前到后为橙弧、字母、细环三组；系统生成的深色外观会把白色字母染成底板深蓝，因此字母图层为深色外观单独指定 `#EDF4FA` 填充。Clear 与着色外观交给系统生成。
-
-消费仓库为 `YunYouJun/augma`，清单中的文件全部对应 `assets/brand/`，两边保留相同的 `manifest.json`。应用打包时用 `actool` 编译 `.icon`，并保留由 SVG 渲染的 ICNS 作为 macOS 15 的兜底。
+在 `YunYouJun/augma` 运行 `pnpm icons:check --source /path/to/YunLeFun/icons`，校验 `assets/brand` 与归档清单及各图层的 SHA-256 是否一致。
 
 ## 添加产品
 

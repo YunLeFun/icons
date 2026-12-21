@@ -12,6 +12,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
     case cardsAppIcon = "cards-app-icon"
     case cmsAppIcon = "cms-app-icon"
     case cookAppIcon = "cook-app-icon"
+    case craftHubAppIcon = "craft-hub-app-icon"
     case designAppIcon = "design-app-icon"
     case driveAppIcon = "drive-app-icon"
     case elBotAppIcon = "el-bot-app-icon"
@@ -24,6 +25,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
     case smapAppIcon = "smap-app-icon"
     case supportAppIcon = "support-app-icon"
     case todoAppIcon = "todo-app-icon"
+    case webResumeAppIcon = "web-resume-app-icon"
     case wentaAppIcon = "wenta-app-icon"
     case yunboxAppIcon = "yunbox-app-icon"
 
@@ -49,6 +51,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .cardsAppIcon: return "cards"
         case .cmsAppIcon: return "cms"
         case .cookAppIcon: return "cook"
+        case .craftHubAppIcon: return "craft-hub"
         case .designAppIcon: return "design"
         case .driveAppIcon: return "drive"
         case .elBotAppIcon: return "el-bot"
@@ -61,6 +64,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .smapAppIcon: return "smap"
         case .supportAppIcon: return "support"
         case .todoAppIcon: return "todo"
+        case .webResumeAppIcon: return "web-resume"
         case .wentaAppIcon: return "wenta"
         case .yunboxAppIcon: return "yunbox"
         }
@@ -77,6 +81,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .cardsAppIcon: return "YunLe Cards"
         case .cmsAppIcon: return "Yunle CMS"
         case .cookAppIcon: return "Cook"
+        case .craftHubAppIcon: return "Craft Hub"
         case .designAppIcon: return "YunLeFun Design"
         case .driveAppIcon: return "YunLe Drive"
         case .elBotAppIcon: return "el-bot"
@@ -89,6 +94,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .smapAppIcon: return "SMAP"
         case .supportAppIcon: return "YunLe Support"
         case .todoAppIcon: return "YunLe Todo"
+        case .webResumeAppIcon: return "Web Resume"
         case .wentaAppIcon: return "Wenta"
         case .yunboxAppIcon: return "YunBox"
         }
@@ -105,6 +111,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .cardsAppIcon: return "云乐卡册"
         case .cmsAppIcon: return "文栈"
         case .cookAppIcon: return "食用手册"
+        case .craftHubAppIcon: return "Craft Hub 本地开发工作台"
         case .designAppIcon: return "云乐坊设计系统"
         case .driveAppIcon: return "云乐盘"
         case .elBotAppIcon: return "el-bot 机器人"
@@ -117,6 +124,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .smapAppIcon: return "SMAP 星际导航"
         case .supportAppIcon: return "云乐坊支持"
         case .todoAppIcon: return "云乐坊待办"
+        case .webResumeAppIcon: return "在线简历"
         case .wentaAppIcon: return "问 TA"
         case .yunboxAppIcon: return "云匣"
         }
@@ -133,6 +141,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .cardsAppIcon: return URL(string: "https://cards.yunle.fun/")
         case .cmsAppIcon: return URL(string: "https://cms.yunle.fun/")
         case .cookAppIcon: return URL(string: "https://cook.yunle.fun/")
+        case .craftHubAppIcon: return URL(string: "https://craft-hub.yunyoujun.cn/")
         case .designAppIcon: return URL(string: "https://ui.yunle.fun/")
         case .driveAppIcon: return URL(string: "https://drive.yunle.fun/")
         case .elBotAppIcon: return URL(string: "https://docs.bot.elpsy.cn/")
@@ -145,6 +154,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .smapAppIcon: return URL(string: "https://smap.yunle.fun/")
         case .supportAppIcon: return URL(string: "https://support.yunle.fun/")
         case .todoAppIcon: return URL(string: "https://todo.yunle.fun/")
+        case .webResumeAppIcon: return URL(string: "https://web-resume.yunyoujun.cn/")
         case .wentaAppIcon: return URL(string: "https://wenta.yunle.fun/")
         case .yunboxAppIcon: return nil
         }

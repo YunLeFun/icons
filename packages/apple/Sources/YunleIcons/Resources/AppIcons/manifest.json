@@ -26,9 +26,9 @@
     {
       "name": "augma-app-icon",
       "product": "augma",
-      "sourceSvgSha256": "6a16865efcb5901005ccbd5d77ff281d0c734e1dfba0800e9e3f27be5ab46332",
-      "pngSha256": "177c9c2324d7c6bc524d1d44da473601ad278abc544613dca6c36f849756c14b",
-      "bytes": 13145
+      "sourceSvgSha256": "234b26b1f7de8845053a914b91e622630d00b80dbbea778efb16072902cd3f3f",
+      "pngSha256": "85eba6ab42f8967a0f1e338c8c14bb3b67d3a7ab904e06ed620c42bdf8d21247",
+      "bytes": 20413
     },
     {
       "name": "brand-app-icon",
@@ -57,6 +57,13 @@
       "sourceSvgSha256": "d53ec42d6a8d8634cb524e8e5befc5de8ab7a5a2cb37a1e9d24265ff1bf3993e",
       "pngSha256": "3f7eca5a94b23d2f94aa5db70f66717bbcda47ca1c11432fb3cd9e195ae335f2",
       "bytes": 16007
+    },
+    {
+      "name": "craft-hub-app-icon",
+      "product": "craft-hub",
+      "sourceSvgSha256": "ca3397aaf424356a6fa031ac33b3666ffc2b20dad73f8f873d2a9abb9a7924f8",
+      "pngSha256": "3f245951c97fa9c11675e0a558f6341155a4621c483e7c37865649302b61961a",
+      "bytes": 5763
     },
     {
       "name": "design-app-icon",
@@ -141,6 +148,13 @@
       "sourceSvgSha256": "03a192e3baf30378b1764e36f8d0f5881d8cc583eb60a9feefab08185422daa9",
       "pngSha256": "ff212225bc3ea29fb8b4adc56b4b3f9d47d244bb41257552a1d1b2b440138866",
       "bytes": 31092
+    },
+    {
+      "name": "web-resume-app-icon",
+      "product": "web-resume",
+      "sourceSvgSha256": "1ac0a0e13ec894de9255c4d665c9560db1919fb0e1e60b50daab17af95a7a1e9",
+      "pngSha256": "a2959e2c8b7daeecef9c408ea0fb58388ef28161cdaeade23ff1efd98d2d085f",
+      "bytes": 9484
     },
     {
       "name": "wenta-app-icon",
