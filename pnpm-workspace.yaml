@@ -1,8 +1,4 @@
 minimumReleaseAgeExcludePrune: true
-minimumReleaseAgeExclude:
-  - '@yunlefun/icons@0.3.1'
-  - '@yunlefun/ui@0.0.6'
-
 trustPolicy: no-downgrade
 shellEmulator: true
 
