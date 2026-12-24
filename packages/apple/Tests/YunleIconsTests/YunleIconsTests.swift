@@ -22,6 +22,8 @@ final class YunleIconsTests: XCTestCase {
         XCTAssertEqual(YunleProductIcon(iconKey: "cook-app-icon"), .cookAppIcon)
         XCTAssertEqual(YunleProductIcon(iconKey: "cms-app-icon"), .cmsAppIcon)
         XCTAssertEqual(YunleProductIcon(iconKey: "drive-app-icon"), .driveAppIcon)
+        XCTAssertEqual(YunleProductIcon(iconKey: "home-app-icon"), .homeAppIcon)
+        XCTAssertEqual(YunleProductIcon.homeAppIcon.websiteURL?.absoluteString, "https://home.yunle.fun/")
         XCTAssertNil(YunleProductIcon(iconKey: "unknown-app-icon"))
     }
 }

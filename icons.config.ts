@@ -122,6 +122,7 @@ const iconsConfig: IconsConfig = {
       'YunLeFun/cards': 'cards',
       'YunLeFun/cms': 'cms',
       'YunLeFun/drive': 'drive',
+      'YunLeFun/home': 'home',
       'YunLeFun/icons': 'icons',
       'YunLeFun/fc': 'fc',
       'YunLeFun/play': 'play',

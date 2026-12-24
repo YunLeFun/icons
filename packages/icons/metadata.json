@@ -165,17 +165,17 @@
     "variant": "mark",
     "title": "YunLeFun Home",
     "titleZh": "云之彼端",
-    "description": "三瓣云与中央月洞门组成的透明主体标记。",
+    "description": "晴空蓝三瓣云与中央月洞门组成的透明主体标记。",
     "category": "official-site",
     "style": "color",
     "tags": ["home", "首页", "云之彼端", "cloud", "portal", "mark", "主体"],
-    "website": "https://www.yunle.fun/",
+    "website": "https://home.yunle.fun/",
     "source": {
-      "repository": "YunLeFun/www.yunle.fun",
-      "path": "public/app-icons/home-brand-mark.svg",
-      "url": "https://github.com/YunLeFun/www.yunle.fun/blob/main/public/app-icons/home-brand-mark.svg",
+      "repository": "YunLeFun/home",
+      "path": "public/brand-mark.svg",
+      "url": "https://github.com/YunLeFun/home/blob/main/public/brand-mark.svg",
       "sync": false,
-      "derivation": "移除预裁圆角底板，保留云门主体。"
+      "derivation": "移除预裁圆角底板与描边，保留晴空蓝 #2563EB 云门主体。"
     }
   },
   {
@@ -184,17 +184,17 @@
     "variant": "app-icon",
     "title": "YunLeFun Home",
     "titleZh": "云之彼端",
-    "description": "满幅纸色背景与云门主体组成的方形应用图标。",
+    "description": "满幅浅天底与晴空蓝云门主体组成的方形应用图标。",
     "category": "official-site",
     "style": "color",
     "tags": ["home", "首页", "云之彼端", "cloud", "portal", "app icon", "完整图标"],
-    "website": "https://www.yunle.fun/",
+    "website": "https://home.yunle.fun/",
     "source": {
-      "repository": "YunLeFun/www.yunle.fun",
-      "path": "public/app-icons/home-brand-mark.svg",
-      "url": "https://github.com/YunLeFun/www.yunle.fun/blob/main/public/app-icons/home-brand-mark.svg",
+      "repository": "YunLeFun/home",
+      "path": "public/brand-mark.svg",
+      "url": "https://github.com/YunLeFun/home/blob/main/public/brand-mark.svg",
       "sync": false,
-      "derivation": "将原圆角底板改为无遮罩的满幅方形背景。"
+      "derivation": "移除圆角与描边，将原稿浅天底 #EFF6FF 扩展为无遮罩的满幅方形背景，保留晴空蓝 #2563EB 云门主体。"
     }
   },
   {

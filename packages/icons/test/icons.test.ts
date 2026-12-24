@@ -51,6 +51,12 @@ describe('@yunlefun/icons', () => {
     expect(icons.icons['fc-mark'].body).toContain('#da4a4a')
     expect(icons.icons['fc-app-icon'].body).toContain('#da4a4a')
     expect(icons.icons['fc-app-icon'].body).toContain('#fff')
+    expect(icons.icons['home-mark'].body).toContain('#2563eb')
+    expect(icons.icons['home-mark'].body).not.toContain('#28312f')
+    expect(icons.icons['home-app-icon'].body).toContain('#eff6ff')
+    expect(icons.icons['home-app-icon'].body).toContain('#2563eb')
+    expect(icons.icons['home-app-icon'].body).not.toContain('#f4f5ef')
+    expect(icons.icons['home-app-icon'].body).not.toContain('#28312f')
   })
 
   it('generates standalone Iconify data with explicit inherited dimensions', async () => {
@@ -92,7 +98,7 @@ describe('@yunlefun/icons', () => {
       'el-bot': 'https://docs.bot.elpsy.cn/',
       fc: 'https://fc.yunle.fun/',
       'go-far-away': 'https://go-far-away.yyj.moe/',
-      home: 'https://www.yunle.fun/',
+      home: 'https://home.yunle.fun/',
       life: undefined,
       play: 'https://play.yunle.fun/',
       skykeeper: undefined,

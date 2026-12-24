@@ -103,9 +103,9 @@
     {
       "name": "home-app-icon",
       "product": "home",
-      "sourceSvgSha256": "98dff13be8ecc6197a061f74150499682ba0ae08e4d47a40cf09f91f20593bb6",
-      "pngSha256": "2571ec31d58a87dafdf95c95c088f0ae2eb454dcc0e4445dfd87da119b49ee59",
-      "bytes": 5025
+      "sourceSvgSha256": "3e93fb133f24a2a0402609ecc0378f669f41cb18483d5fdff061bc722c9fd364",
+      "pngSha256": "9314e134d3031fc6f4ca7804b5eea15b5b1558c2422bfe4ab04988c9b65d556b",
+      "bytes": 4597
     },
     {
       "name": "life-app-icon",

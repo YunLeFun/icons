@@ -9,6 +9,7 @@
 | 站点 | 已登记图标 | 在线素材 |
 | --- | --- | --- |
 | `https://admin.yunle.fun` | `brand-app-icon`，共用云乐坊品牌 | [SVG](https://icons.yunle.fun/products/brand/app-icon.svg) |
+| `https://home.yunle.fun` | `home-app-icon` | [SVG](https://icons.yunle.fun/products/home/app-icon.svg) |
 | `https://support.yunle.fun` | `support-app-icon` | [SVG](https://icons.yunle.fun/products/support/app-icon.svg) |
 
 URL 可使用本站 `/products/<product>/<variant>.svg`，也可使用本仓库固定提交的 GitHub 原始 SVG。来源必须是已登记图标，摘要与 canonical 文件一致；每个 origin 只允许一条记录。共享品牌不建立重复 SVG 文件。

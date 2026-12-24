@@ -147,7 +147,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .elBotAppIcon: return URL(string: "https://docs.bot.elpsy.cn/")
         case .fcAppIcon: return URL(string: "https://fc.yunle.fun/")
         case .goFarAwayAppIcon: return URL(string: "https://go-far-away.yyj.moe/")
-        case .homeAppIcon: return URL(string: "https://www.yunle.fun/")
+        case .homeAppIcon: return URL(string: "https://home.yunle.fun/")
         case .lifeAppIcon: return nil
         case .playAppIcon: return URL(string: "https://play.yunle.fun/")
         case .skykeeperAppIcon: return nil
