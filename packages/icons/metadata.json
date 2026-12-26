@@ -703,6 +703,42 @@
     }
   },
   {
+    "name": "bot-mark",
+    "product": "bot",
+    "variant": "mark",
+    "title": "YunLeFun Bot",
+    "titleZh": "小云 Bot",
+    "description": "透明画布上的蓝色三弧云朵，双眼镂空。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["bot", "小云", "xiaoyun", "云朵", "cloud", "AI", "自动化", "助手", "mark"],
+    "website": "https://bot.yunle.fun/",
+    "source": {
+      "repository": "YunLeFun/bot",
+      "path": "assets/brand/bot-mark.svg",
+      "url": "https://github.com/YunLeFun/bot/blob/main/assets/brand/bot-mark.svg",
+      "sync": true
+    }
+  },
+  {
+    "name": "bot-app-icon",
+    "product": "bot",
+    "variant": "app-icon",
+    "title": "YunLeFun Bot",
+    "titleZh": "小云 Bot",
+    "description": "蓝色纵向渐变底板上的白色小云，云朵宽度占画布的 72%。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["bot", "小云", "xiaoyun", "云朵", "cloud", "AI", "自动化", "助手", "app-icon"],
+    "website": "https://bot.yunle.fun/",
+    "source": {
+      "repository": "YunLeFun/bot",
+      "path": "assets/brand/bot-app-icon.svg",
+      "url": "https://github.com/YunLeFun/bot/blob/main/assets/brand/bot-app-icon.svg",
+      "sync": true
+    }
+  },
+  {
     "name": "el-bot-mark",
     "product": "el-bot",
     "variant": "mark",

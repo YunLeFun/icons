@@ -6,8 +6,8 @@ import { appAssetManifest, filterAppAssets, isPublicHttpsUrl, parseAppAssetManif
 
 describe('external app asset contract', () => {
   it('registers site origins against existing canonical SVGs without copying brand artwork', () => {
-    expect(appAssetManifest.websiteIcons?.map(entry => entry.origin)).toEqual(['https://admin.yunle.fun', 'https://home.yunle.fun', 'https://support.yunle.fun'])
-    expect(appAssetManifest.websiteIcons?.map(entry => entry.icon)).toEqual(['brand-app-icon', 'home-app-icon', 'support-app-icon'])
+    expect(appAssetManifest.websiteIcons?.map(entry => entry.origin)).toEqual(['https://admin.yunle.fun', 'https://bot.yunle.fun', 'https://home.yunle.fun', 'https://support.yunle.fun'])
+    expect(appAssetManifest.websiteIcons?.map(entry => entry.icon)).toEqual(['brand-app-icon', 'bot-app-icon', 'home-app-icon', 'support-app-icon'])
     for (const entry of appAssetManifest.websiteIcons ?? []) {
       const source = readFileSync(resolve('../packages/icons/svg', `${entry.icon}.svg`))
       expect(createHash('sha256').update(source).digest('hex')).toBe(entry.sha256)

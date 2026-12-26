@@ -44,6 +44,10 @@ describe('@yunlefun/icons', () => {
     expect(icons.icons['design-app-icon'].body).not.toContain('currentColor')
     expect(icons.icons['apps-app-icon'].body).toContain('#0078e7')
     expect(icons.icons['apps-app-icon'].body).toContain('#fff')
+    expect(icons.icons['bot-mark'].body).toContain('#0a84ff')
+    expect(icons.icons['bot-app-icon'].body).toContain('#24c6ff')
+    expect(icons.icons['bot-app-icon'].body).toContain('#007aff')
+    expect(icons.icons['bot-app-icon'].body).toContain('#fff')
     expect(icons.icons['go-far-away-mark'].body).toContain('currentColor')
     expect(icons.icons['go-far-away-mark'].body).toContain('#1e91fd')
     expect(icons.icons['go-far-away-mark'].body).toContain('#82c14a')
@@ -88,6 +92,7 @@ describe('@yunlefun/icons', () => {
       'advjs-studio': 'https://advjs.yunle.fun/',
       apps: 'https://apps.yunle.fun/',
       augma: 'https://augma.yyj.moe/',
+      bot: 'https://bot.yunle.fun/',
       brand: 'https://www.yunle.fun/',
       cards: 'https://cards.yunle.fun/',
       cms: 'https://cms.yunle.fun/',

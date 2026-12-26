@@ -31,6 +31,13 @@
       "bytes": 20413
     },
     {
+      "name": "bot-app-icon",
+      "product": "bot",
+      "sourceSvgSha256": "b05f7de70dbbeb26e77a74a31b139c2fa2e2f300df0d45660eb4b367a70b5afa",
+      "pngSha256": "9d8d52c73d62d0142f55ba55c6bdc4a50054b54efc5e0b24acc6f1df9a9107ec",
+      "bytes": 4897
+    },
+    {
       "name": "brand-app-icon",
       "product": "brand",
       "sourceSvgSha256": "b9983de18b6998a15f216041423eb6bf5da0023bc1f27e1517c4a5e1e0442c99",

@@ -8,6 +8,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
     case advjsStudioAppIcon = "advjs-studio-app-icon"
     case appsAppIcon = "apps-app-icon"
     case augmaAppIcon = "augma-app-icon"
+    case botAppIcon = "bot-app-icon"
     case brandAppIcon = "brand-app-icon"
     case cardsAppIcon = "cards-app-icon"
     case cmsAppIcon = "cms-app-icon"
@@ -47,6 +48,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .advjsStudioAppIcon: return "advjs-studio"
         case .appsAppIcon: return "apps"
         case .augmaAppIcon: return "augma"
+        case .botAppIcon: return "bot"
         case .brandAppIcon: return "brand"
         case .cardsAppIcon: return "cards"
         case .cmsAppIcon: return "cms"
@@ -77,6 +79,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .advjsStudioAppIcon: return "ADV.JS Studio"
         case .appsAppIcon: return "YunLeFun Apps"
         case .augmaAppIcon: return "Augma"
+        case .botAppIcon: return "YunLeFun Bot"
         case .brandAppIcon: return "YunLeFun"
         case .cardsAppIcon: return "YunLe Cards"
         case .cmsAppIcon: return "Yunle CMS"
@@ -107,6 +110,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .advjsStudioAppIcon: return "ADV.JS Studio 互动叙事工作室"
         case .appsAppIcon: return "云乐坊应用中心"
         case .augmaAppIcon: return "Augma"
+        case .botAppIcon: return "小云 Bot"
         case .brandAppIcon: return "云乐坊品牌"
         case .cardsAppIcon: return "云乐卡册"
         case .cmsAppIcon: return "文栈"
@@ -137,6 +141,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .advjsStudioAppIcon: return URL(string: "https://advjs.yunle.fun/")
         case .appsAppIcon: return URL(string: "https://apps.yunle.fun/")
         case .augmaAppIcon: return URL(string: "https://augma.yyj.moe/")
+        case .botAppIcon: return URL(string: "https://bot.yunle.fun/")
         case .brandAppIcon: return URL(string: "https://www.yunle.fun/")
         case .cardsAppIcon: return URL(string: "https://cards.yunle.fun/")
         case .cmsAppIcon: return URL(string: "https://cms.yunle.fun/")

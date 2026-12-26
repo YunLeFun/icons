@@ -9,6 +9,7 @@
 | 站点 | 已登记图标 | 在线素材 |
 | --- | --- | --- |
 | `https://admin.yunle.fun` | `brand-app-icon`，共用云乐坊品牌 | [SVG](https://icons.yunle.fun/products/brand/app-icon.svg) |
+| `https://bot.yunle.fun` | `bot-app-icon` | [SVG](https://icons.yunle.fun/products/bot/app-icon.svg) |
 | `https://home.yunle.fun` | `home-app-icon` | [SVG](https://icons.yunle.fun/products/home/app-icon.svg) |
 | `https://support.yunle.fun` | `support-app-icon` | [SVG](https://icons.yunle.fun/products/support/app-icon.svg) |
 

@@ -1,6 +1,6 @@
 {
   "prefix": "ylf",
-  "lastModified": 1798087344,
+  "lastModified": 1798310655,
   "icons": {
     "advjs-app-icon": {
       "body": "<defs><radialGradient id=\"svgID0\" cx=\"54%\" cy=\"38%\" r=\"82%\"><stop stop-color=\"#232c4e\"/><stop offset=\".56\" stop-color=\"#14182d\"/><stop offset=\"1\" stop-color=\"#090b16\"/></radialGradient><radialGradient id=\"svgID1\"><stop stop-color=\"#32dbe8\" stop-opacity=\".3\"/><stop offset=\"1\" stop-color=\"#32dbe8\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"svgID2\" x1=\"4\" x2=\"18\" y1=\"4\" y2=\"21\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#22ffe9\"/><stop offset=\"1\" stop-color=\"#2595e9\"/></linearGradient><filter id=\"svgID3\" width=\"170%\" height=\"180%\" x=\"-35%\" y=\"-35%\"><feDropShadow dx=\"0\" dy=\".32\" flood-color=\"#02050d\" flood-opacity=\".48\" stdDeviation=\".42\"/></filter></defs><path fill=\"url(#svgID0)\" d=\"M0 0h1024v1024H0z\"/><circle cx=\"528\" cy=\"487\" r=\"386\" fill=\"url(#svgID1)\"/><g filter=\"url(#svgID3)\" transform=\"rotate(-4 1347.724 -1050.085)scale(34)\"><path fill=\"url(#svgID2)\" d=\"M14 10.25 17 8v6l-3-2.25V14H7V8h7zM5.763 17H20V5H4v13.385zm.692 2L2 22.5V4a1 1 0 011-1h18a1 1 0 011 1v14a1 1 0 01-1 1z\"/></g>",
@@ -41,6 +41,12 @@
       "body": "<path fill=\"#168fa8\" d=\"M874.78 499.33a363 363 0 01-462.84 361.61 13 13 0 017.17-24.99 337 337 0 00429.68-335.71 13 13 0 0125.99-.91m-725.56 25.34a363 363 0 01462.84-361.61 13 13 0 01-7.17 24.99 337 337 0 00-429.68 335.71 13 13 0 01-25.99.91\"/><path fill=\"#ff810e\" d=\"M684.77 187.08a368 368 0 01184.3 235.89 18 18 0 01-34.93 8.71 332 332 0 00-166.28-212.82 18 18 0 0116.91-31.78M339.23 836.92a368 368 0 01-184.3-235.89 18 18 0 0134.93-8.71 332 332 0 00166.28 212.82 18 18 0 01-16.91 31.78\"/><path fill=\"#173248\" d=\"m284.41 651.12 201-385a30 30 0 0153.18 0l201 385a30 30 0 01-53.18 27.76L520 360.15q-8-15.33-16 0L337.59 678.88a30 30 0 01-53.18-27.76M458 670h108a30 30 0 010 60H458a30 30 0 010-60\"/>",
       "width": 1024,
       "height": 1024
+    },
+    "bot-app-icon": {
+      "body": "<defs><linearGradient id=\"svgID0\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#24c6ff\"/><stop offset=\"100%\" stop-color=\"#007aff\"/></linearGradient></defs><path fill=\"url(#svgID0)\" d=\"M0 0h64v64H0z\"/><path fill=\"#003d8c\" fill-opacity=\".22\" fill-rule=\"evenodd\" d=\"M18.777 48.726a9.817 9.817 0 01-1.44-19.527 15.226 15.226 0 0129.327 0 9.817 9.817 0 01-1.441 19.527Zm6.772-15.441a1.728 1.728 0 013.456 0v4.838a1.728 1.728 0 01-3.456 0zm9.446 0a1.728 1.728 0 013.456 0v4.838a1.728 1.728 0 01-3.456 0z\"/><path fill=\"#fff\" fill-rule=\"evenodd\" d=\"M18.777 47.326a9.817 9.817 0 01-1.44-19.527 15.226 15.226 0 0129.327 0 9.817 9.817 0 01-1.441 19.527Zm6.772-15.441a1.728 1.728 0 013.456 0v4.838a1.728 1.728 0 01-3.456 0zm9.446 0a1.728 1.728 0 013.456 0v4.838a1.728 1.728 0 01-3.456 0z\"/>"
+    },
+    "bot-mark": {
+      "body": "<path fill=\"#0a84ff\" fill-rule=\"evenodd\" d=\"M17.078 49.296a11.078 11.078 0 01-1.626-22.037 17.183 17.183 0 0133.096 0 11.078 11.078 0 01-1.626 22.037ZM24.72 31.87a1.95 1.95 0 013.9 0v5.46a1.95 1.95 0 01-3.9 0zm10.66 0a1.95 1.95 0 013.9 0v5.46a1.95 1.95 0 01-3.9 0z\"/>"
     },
     "brand-app-icon": {
       "body": "<path fill=\"#2563eb\" d=\"M0 0h100v100H0z\"/><g fill=\"#fff\"><path d=\"M45.92 50 34.7 56.478V43.522zm20.4 0a6.12 6.12 0 11-12.24 0 6.12 6.12 0 0112.24 0\"/><path fill-rule=\"evenodd\" d=\"M73.8 26.2H26.2v10.2H16v27.2h10.2v10.2h47.6V63.6H84V36.4H73.8zm0 10.2H26.2v27.2h47.6z\" clip-rule=\"evenodd\"/></g>",

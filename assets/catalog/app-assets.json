@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "scope": "desktop-catalog-artwork",
   "hashMeaning": "sha256 identifies the stored object; COS PNG imageSlim responses may transform master bytes",
   "assets": [
@@ -1732,6 +1732,13 @@
       "icon": "brand-app-icon",
       "url": "https://raw.githubusercontent.com/YunLeFun/icons/73c6a0173e79cd0e8a12403b6b469f450f3061d7/packages/icons/svg/brand-app-icon.svg",
       "sha256": "b9983de18b6998a15f216041423eb6bf5da0023bc1f27e1517c4a5e1e0442c99"
+    },
+    {
+      "origin": "https://bot.yunle.fun",
+      "title": "小云 Bot",
+      "icon": "bot-app-icon",
+      "url": "https://icons.yunle.fun/products/bot/app-icon.svg",
+      "sha256": "b05f7de70dbbeb26e77a74a31b139c2fa2e2f300df0d45660eb4b367a70b5afa"
     },
     {
       "origin": "https://home.yunle.fun",

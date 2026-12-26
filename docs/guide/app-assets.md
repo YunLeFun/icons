@@ -11,6 +11,12 @@
 
 `assets/apps` 下的 PNG 使用 Git LFS 存储；同步前在中心仓库 checkout 中执行 `git lfs install` 并 `git lfs pull`，否则清单哈希校验会失败。
 
+## 小云 Bot v1
+
+小云 Bot 的透明蓝云标记为 `ylf:bot-mark`，白云配蓝色渐变底板的方形图标为 `ylf:bot-app-icon`。这两个名称与开源机器人框架的 `el-bot` 图标分开维护。
+
+`assets/apps/bot/v1` 保存两份原始 SVG、图标许可、分层 `AppIcon.icon` 与 SHA-256 清单，对应 [YunLeFun/bot 的品牌资源](https://github.com/YunLeFun/bot/tree/main/assets/brand)。iOS 与 macOS 共用主色 `#0A84FF`，深色外观下云朵为 `#54C7FF`。静态图标的底板从顶部 `#24C6FF` 渐变到底部 `#007AFF`。
+
 ## 暴力电驴 v2
 
 当前归档包含珊瑚红电驴、金色闪电和青色速度线的原图、1024 px 方形主图、生成提示词，以及单图层 Icon Composer 项目。原稿位于 `assets/apps/dayun-kicker/v2`，来源为 `YunLeFun/dayun-kicker` 中已确认的图标设计。

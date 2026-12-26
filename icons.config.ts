@@ -119,6 +119,7 @@ const iconsConfig: IconsConfig = {
     repositoriesRoot,
     repositories: {
       'YunLeFun/apps.yunle.fun': 'apps.yunle.fun',
+      'YunLeFun/bot': 'bot',
       'YunLeFun/cards': 'cards',
       'YunLeFun/cms': 'cms',
       'YunLeFun/drive': 'drive',

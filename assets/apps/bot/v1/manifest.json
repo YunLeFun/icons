@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "product": "bot",
+  "displayName": "小云 Bot",
+  "version": "v1",
+  "canonical": {
+    "repository": "YunLeFun/icons",
+    "path": "assets/apps/bot/v1"
+  },
+  "provenance": {
+    "kind": "vector-artwork",
+    "originalRepository": "YunLeFun/bot",
+    "originalPath": "assets/brand/bot-app-icon.svg",
+    "created": "2026-12-27"
+  },
+  "files": {
+    "bot-app-icon.svg": "cec5eb8d37f9924262aaf2dc79fcc5ae483d9f20e8d67e58c4be2d87425dcea9",
+    "bot-mark.svg": "7545bdb8b1e660422d01a560512632966a85ecb8864e1d347b3713fb474c1fe4",
+    "AppIcon.icon/icon.json": "2ffb1216682709b6bf3d92eebbd3eb2f8148a7db13f14050856ec620109f8479",
+    "AppIcon.icon/Assets/cloud.svg": "bb9ad87e99dd033d7cae34c1be1b2ce65c706c19d529de4e3891d2117f3577e6",
+    "AppIcon-LICENSE.txt": "9b3fadd62cf29af8f81a11fb543d12fe43ad0a18e399539ef04caf7bab34eec4"
+  }
+}

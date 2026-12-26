@@ -17,6 +17,9 @@ final class YunleIconsTests: XCTestCase {
 
     func testCoreEcosystemIconsExistAndSupportPrefixNormalization() {
         XCTAssertEqual(YunleProductIcon(iconKey: "ylf:todo-app-icon"), .todoAppIcon)
+        XCTAssertEqual(YunleProductIcon(iconKey: "ylf:bot-app-icon"), .botAppIcon)
+        XCTAssertEqual(YunleProductIcon.botAppIcon.titleZh, "小云 Bot")
+        XCTAssertEqual(YunleProductIcon.botAppIcon.websiteURL?.absoluteString, "https://bot.yunle.fun/")
         XCTAssertEqual(YunleProductIcon(iconKey: " brand-app-icon "), .brandAppIcon)
         XCTAssertEqual(YunleProductIcon(iconKey: "LIFE-APP-ICON"), .lifeAppIcon)
         XCTAssertEqual(YunleProductIcon(iconKey: "cook-app-icon"), .cookAppIcon)
