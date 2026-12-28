@@ -59,6 +59,13 @@
       "bytes": 7697
     },
     {
+      "name": "comments-app-icon",
+      "product": "comments",
+      "sourceSvgSha256": "166213bd8990876db564d4882e1bc1e19ddc72e0260d5374a116a7dcfe416f8d",
+      "pngSha256": "99efcb4e2750dc5f8cd2225f0dc33df7168ff4680b3f7cc03f703663539b560b",
+      "bytes": 27631
+    },
+    {
       "name": "cook-app-icon",
       "product": "cook",
       "sourceSvgSha256": "d53ec42d6a8d8634cb524e8e5befc5de8ab7a5a2cb37a1e9d24265ff1bf3993e",

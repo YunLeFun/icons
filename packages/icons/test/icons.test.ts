@@ -48,6 +48,9 @@ describe('@yunlefun/icons', () => {
     expect(icons.icons['bot-app-icon'].body).toContain('#24c6ff')
     expect(icons.icons['bot-app-icon'].body).toContain('#007aff')
     expect(icons.icons['bot-app-icon'].body).toContain('#fff')
+    expect(icons.icons['comments-mark'].body).toContain('currentColor')
+    expect(icons.icons['comments-app-icon'].body.toLowerCase()).toContain('#24c6ff')
+    expect(icons.icons['comments-app-icon'].body.toLowerCase()).toContain('#007aff')
     expect(icons.icons['go-far-away-mark'].body).toContain('currentColor')
     expect(icons.icons['go-far-away-mark'].body).toContain('#1e91fd')
     expect(icons.icons['go-far-away-mark'].body).toContain('#82c14a')
@@ -96,6 +99,7 @@ describe('@yunlefun/icons', () => {
       brand: 'https://www.yunle.fun/',
       cards: 'https://cards.yunle.fun/',
       cms: 'https://cms.yunle.fun/',
+      comments: undefined,
       cook: 'https://cook.yunle.fun/',
       'craft-hub': 'https://craft-hub.yunyoujun.cn/',
       design: 'https://ui.yunle.fun/',
