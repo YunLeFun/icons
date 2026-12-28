@@ -106,6 +106,7 @@ const iconsConfig: IconsConfig = {
     default: { mode: 'preserve' },
     icons: {
       'brand-mark': { mode: 'current-color' },
+      'comments-mark': { mode: 'current-color' },
       'design-mark': { mode: 'current-color' },
       'apps-app-icon': { mode: 'replace-current-color', color: '#0078E7' },
     },

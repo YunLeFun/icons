@@ -12,6 +12,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
     case brandAppIcon = "brand-app-icon"
     case cardsAppIcon = "cards-app-icon"
     case cmsAppIcon = "cms-app-icon"
+    case commentsAppIcon = "comments-app-icon"
     case cookAppIcon = "cook-app-icon"
     case craftHubAppIcon = "craft-hub-app-icon"
     case designAppIcon = "design-app-icon"
@@ -52,6 +53,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .brandAppIcon: return "brand"
         case .cardsAppIcon: return "cards"
         case .cmsAppIcon: return "cms"
+        case .commentsAppIcon: return "comments"
         case .cookAppIcon: return "cook"
         case .craftHubAppIcon: return "craft-hub"
         case .designAppIcon: return "design"
@@ -83,6 +85,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .brandAppIcon: return "YunLeFun"
         case .cardsAppIcon: return "YunLe Cards"
         case .cmsAppIcon: return "Yunle CMS"
+        case .commentsAppIcon: return "Yunle Comments"
         case .cookAppIcon: return "Cook"
         case .craftHubAppIcon: return "Craft Hub"
         case .designAppIcon: return "YunLeFun Design"
@@ -114,6 +117,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .brandAppIcon: return "云乐坊品牌"
         case .cardsAppIcon: return "云乐卡册"
         case .cmsAppIcon: return "文栈"
+        case .commentsAppIcon: return "云言"
         case .cookAppIcon: return "食用手册"
         case .craftHubAppIcon: return "Craft Hub 本地开发工作台"
         case .designAppIcon: return "云乐坊设计系统"
@@ -145,6 +149,7 @@ public enum YunleProductIcon: String, CaseIterable, Codable, Sendable, Hashable 
         case .brandAppIcon: return URL(string: "https://www.yunle.fun/")
         case .cardsAppIcon: return URL(string: "https://cards.yunle.fun/")
         case .cmsAppIcon: return URL(string: "https://cms.yunle.fun/")
+        case .commentsAppIcon: return nil
         case .cookAppIcon: return URL(string: "https://cook.yunle.fun/")
         case .craftHubAppIcon: return URL(string: "https://craft-hub.yunyoujun.cn/")
         case .designAppIcon: return URL(string: "https://ui.yunle.fun/")

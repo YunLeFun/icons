@@ -919,5 +919,41 @@
       "url": "https://github.com/YunLeFun/todo/blob/main/apps/web/public/todo-app-icon.svg",
       "sync": true
     }
+  },
+  {
+    "name": "comments-mark",
+    "product": "comments",
+    "variant": "mark",
+    "title": "Yunle Comments",
+    "titleZh": "云言",
+    "description": "双层叠置云感对话气泡的单色标记，使用 mask 分层以保持小尺寸清晰度。",
+    "category": "utility",
+    "style": "monotone",
+    "tags": ["comments", "云言", "评论", "对话", "气泡", "reply", "mark", "主体"],
+    "source": {
+      "repository": "YunLeFun/icons",
+      "path": "packages/icons/svg/comments-mark.svg",
+      "url": "https://github.com/YunLeFun/icons/blob/main/packages/icons/svg/comments-mark.svg",
+      "sync": false,
+      "derivation": "为云言（Yunle Comments）原创的双层云感对话气泡图标；以本仓库 SVG 为唯一图形来源。"
+    }
+  },
+  {
+    "name": "comments-app-icon",
+    "product": "comments",
+    "variant": "app-icon",
+    "title": "Yunle Comments",
+    "titleZh": "云言",
+    "description": "满幅清爽天蓝渐变背景与双层磨砂液态玻璃云感对话气泡组成的方形应用图标。",
+    "category": "utility",
+    "style": "color",
+    "tags": ["comments", "云言", "评论", "对话", "气泡", "reply", "glass", "app-icon", "完整图标"],
+    "source": {
+      "repository": "YunLeFun/icons",
+      "path": "packages/icons/svg/comments-app-icon.svg",
+      "url": "https://github.com/YunLeFun/icons/blob/main/packages/icons/svg/comments-app-icon.svg",
+      "sync": false,
+      "derivation": "为云言（Yunle Comments）原创的双层云感对话气泡图标；以本仓库 SVG 为唯一图形来源。"
+    }
   }
 ]
