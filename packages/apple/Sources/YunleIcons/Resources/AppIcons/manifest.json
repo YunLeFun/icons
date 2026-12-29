@@ -61,9 +61,9 @@
     {
       "name": "comments-app-icon",
       "product": "comments",
-      "sourceSvgSha256": "166213bd8990876db564d4882e1bc1e19ddc72e0260d5374a116a7dcfe416f8d",
-      "pngSha256": "99efcb4e2750dc5f8cd2225f0dc33df7168ff4680b3f7cc03f703663539b560b",
-      "bytes": 27631
+      "sourceSvgSha256": "4beac6a165f0711b7d9c4b250b8aeb5031ac186421a9bc69b5148ee150cccd27",
+      "pngSha256": "1cec561155b9d7ed5d60229ae6269e03ebedc2888866a575729b71aeaadb063c",
+      "bytes": 40113
     },
     {
       "name": "cook-app-icon",

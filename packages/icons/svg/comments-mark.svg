@@ -1,21 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
   <defs>
-    <path id="m-bubble" d="M 6 33.8 C 6 27.2 10.6 22.8 16.6 22.8 C 18.6 22.8 20.1 23.3 21.5 24.1 C 23.6 21 27.1 19.2 31.1 19.2 C 38.2 19.2 43.2 24.4 43.2 31.6 L 43.2 34.4 C 43.2 40.3 39.2 44.6 33.2 44.6 L 20.6 44.6 C 17.5 48.3 12.6 51 8.8 51.4 C 7.5 51.5 7 50.4 8 49.1 C 9.3 47.4 10.2 45.4 10.4 43.1 C 7.5 41.1 6 37.8 6 33.8 Z"/>
+    <path id="m-bubble" d="M6 35.6c0-4.8 3.2-8.4 7.6-8.8 1.2-4 4.6-6.4 8.4-5.8 2.4-3.4 6.1-4.6 9.8-3.8 4.6 1 7.8 4.8 8.2 9.6 2.9 1.4 4.8 4.4 4.8 8 0 5.5-4.5 9.4-10.6 9.4H20.4c-2.2 3.2-5.9 5.6-8.8 6-1.4.2-2.1-.8-1.3-2.2 1-1.7 1.8-3.4 1.9-5.2-3.8-1.1-6.2-3.8-6.2-7.2Z" />
     <mask id="m-cut">
-      <rect width="48" height="48" fill="#fff"/>
-      <g transform="translate(-3.4 -3.1) scale(0.85)">
-        <use href="#m-bubble" fill="#000" stroke="#000" stroke-width="5.6" stroke-linejoin="round"/>
-      </g>
+      <rect width="48" height="48" fill="#fff" />
+      <use href="#m-bubble" fill="#000" stroke="#000" stroke-width="5.6" stroke-linejoin="round" transform="matrix(.8 0 0 .8 -2.62 .95)" />
     </mask>
   </defs>
   <g fill="currentColor">
     <g mask="url(#m-cut)">
-      <g transform="translate(-3.4 -3.1) scale(0.85)">
-        <use href="#m-bubble" transform="translate(63.4 -3.2) scale(-0.75 0.75)"/>
-      </g>
+      <use href="#m-bubble" transform="matrix(-.648 0 0 .648 49.7 -2.73)" />
     </g>
-    <g transform="translate(-3.4 -3.1) scale(0.85)">
-      <use href="#m-bubble"/>
-    </g>
+    <use href="#m-bubble" transform="matrix(.8 0 0 .8 -2.62 .95)" />
   </g>
 </svg>
